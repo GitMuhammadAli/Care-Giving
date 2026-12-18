@@ -18,7 +18,8 @@ export const metadata: Metadata = {
   description:
     'A quieter way to coordinate care for the people who matter most. Share updates, organize tasks, and stay connected—without the noise.',
   keywords: ['caregiving', 'family care', 'elderly care', 'medication tracking', 'care coordination'],
-  authors: [{ name: 'CareCircle' }],
+  authors: [{ name: 'Ali Shahid', url: 'https://alishahid-dev.vercel.app/' }],
+  creator: 'Ali Shahid',
   manifest: '/manifest.json',
   appleWebApp: {
     capable: true,
