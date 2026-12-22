@@ -259,8 +259,9 @@ export default function CaregiversPage() {
         {/* Family Space Selector */}
         <FamilySpaceSelector />
 
-        {/* Current On Duty */}
-        {onDuty && (
+        {/* Current On Duty. The API answers "nobody on duty" with an empty body,
+            which the client turns into an empty object, so check the fields. */}
+        {onDuty?.caregiver && onDuty?.shift && (
           <Card variant="success">
             <div className="flex items-start sm:items-center gap-3 sm:gap-4 flex-wrap sm:flex-nowrap">
               <Avatar
