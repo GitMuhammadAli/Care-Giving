@@ -84,7 +84,7 @@ Data:
 
 Respond in JSON with keys: summary (string), highlights (string[]), concerns (string[])`;
 
-  const modelName = process.env.GEMINI_MODEL || 'gemini-2.0-flash';
+  const modelName = process.env.GEMINI_MODEL || 'gemini-flash-latest';
   const model = ai.getGenerativeModel({
     model: modelName,
     generationConfig: {

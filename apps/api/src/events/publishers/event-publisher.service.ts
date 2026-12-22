@@ -111,6 +111,13 @@ export class EventPublisherService {
       careRecipientId,
     };
 
+    if (!this.amqpConnection.connected) {
+      // A publish while disconnected is buffered and its promise never
+      // settles, which would hang the HTTP request that triggered it.
+      this.logger.warn(`RabbitMQ not connected, skipped event ${eventType}`);
+      return;
+    }
+
     try {
       await this.amqpConnection.publish(exchange, eventType, event, {
         persistent: true,
@@ -168,6 +175,11 @@ export class EventPublisherService {
       correlationId: options.correlationId || uuidv4(),
       causedBy: options.causedBy,
     };
+
+    if (!this.amqpConnection.connected) {
+      this.logger.warn(`RabbitMQ not connected, skipped audit event ${eventType}`);
+      return;
+    }
 
     try {
       await this.amqpConnection.publish(

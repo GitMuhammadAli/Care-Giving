@@ -419,7 +419,7 @@ export const websocketConfig = registerAs("websocket", () => ({
 export const aiConfig = registerAs("ai", () => ({
   geminiApiKey: optionalString("GEMINI_API_KEY"),
   enabled: !!optionalString("GEMINI_API_KEY"),
-  model: optionalString("GEMINI_MODEL", "gemini-2.0-flash"),
+  model: optionalString("GEMINI_MODEL", "gemini-flash-latest"),
   embeddingModel: optionalString("GEMINI_EMBEDDING_MODEL", "gemini-embedding-001"),
 }));
 

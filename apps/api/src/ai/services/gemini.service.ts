@@ -42,7 +42,7 @@ export class GeminiService implements OnModuleInit {
   private requestQueue: Promise<any> = Promise.resolve();
 
   constructor(private readonly configService: ConfigService) {
-    this.modelName = this.configService.get<string>('ai.model') || 'gemini-2.0-flash';
+    this.modelName = this.configService.get<string>('ai.model') || 'gemini-flash-latest';
     this.embeddingModelName =
       this.configService.get<string>('ai.embeddingModel') || 'gemini-embedding-001';
   }
