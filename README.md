@@ -6,7 +6,7 @@ A comprehensive, AI-powered caregiving coordination platform that helps families
 
 | | URL |
 |--|-----|
-| **Web App** | [carecircle.vercel.app](https://carecircle.vercel.app) |
+| **Web App** | [care-giving-web.vercel.app](https://care-giving-web.vercel.app) |
 | **API** | [carecircle-api.onrender.com](https://carecircle-api.onrender.com) |
 | **Demo Login** | `demo@carecircle.com` / `Demo1234!` |
 
